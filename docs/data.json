@@ -1,227 +1,236 @@
 {
+ "Tools & Dev": [
+  {
+   "title": "Selecting the right infrastructure for enterprise agentic AI - SDxCentral",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDdVamtEdHNoeDZySnl2YkdqQzRQZm5KVC10Ni13VXAxMDgxOGlvNUh6RWh6UjRMVVk3dVc2SzUwR0dxdUh6QWVnczdIZENDYnVob0N6VW8xQVVEbHR5dnJRTGhZMG5fTDRLN3dMa1gwMjkzeDZ3TDdwUWtWOXQ1c0VtUkJTaXg0M01vNTZsZVplNmdYX2Y0MUlubGxvMGNkNVE?oc=5",
+   "source": "SDxCentral",
+   "score": 8,
+   "pref": false
+  },
+  {
+   "title": "As distros debate using AI code, Linux 7.5 may add AI agent guides for kernel devs - XDA",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkpUWjIxNW1wN1dOMmIxcEI0TXVMVWY4cFBRSDlqRExQX09wTzBTakNjSnFmbmgyclh3ZjRkdUFFUGhaV2JrOUQyLXZWdGJmU29LQWFuamdwUzJIcTZ4aTJERGgxbGU4OVFCVE1nTUdZRFFrbmUwakIyaUJ6WEpfdFVUVWM1TmVEajdZczRHRXgxVU42R0JNMGdlcjhFNjc4TWtCVnFhNmU?oc=5",
+   "source": "XDA",
+   "score": 7,
+   "pref": true
+  },
+  {
+   "title": "4 jobs I hand to Claude Code that have nothing to do with writing software - XDA",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWlkcXNfSUN2Yi1meGdYdlN4ellRMzFDRkE0Q09leVRmZTBzdUVRc0JWN1ZXUThZUm1BLUFaanNxNG9yYjNwVFhBSklhOUhYclV1aGM5WDFQd2tCNXNYU011RjVmRnhETzRMMnlyaGhKcGhmMUYwTGRWbXA1MC1jczV0TGpicExHUEN2RU94NE1oN0lUbUJiVC1UaDFBQ19ZREZRbFpwSW9tUQ?oc=5",
+   "source": "XDA",
+   "score": 7,
+   "pref": true
+  },
+  {
+   "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement - Hacker News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4SVdvQ1lQNEVTcGZ2UGNhUVh3SUg2NWxsVmQ3V3VmZ3lPS0xMYmJWZnJQc3hTajZwTzdMM3ZralNvRFpITEo2b1FPUUQ3djFUS3JDaU9Mek4?oc=5",
+   "source": "Hacker News",
+   "score": 7,
+   "pref": true
+  },
+  {
+   "title": "Show HN: Fleetlayer \u2013 Framework for running many AI agents on multiple machines - Hacker News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04MFVwZmFZek5pRDI3RW9DcmtkQUg5bTJxOXFLWl9ManhIcmRFZVgwS3g3R2NTSlNVT21FcDFkVHNhVVRaZ2MyZ21YZDRDWk5Pa0h5LXdLaHM?oc=5",
+   "source": "Hacker News",
+   "score": 7,
+   "pref": true
+  }
+ ],
  "Food for thought": [
   {
-   "title": "Data centres will need 10% of Swiss electricity by 2050 - SWI swissinfo.ch",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWtfY2tvajc4b1kzSXdtQTBzM2xOUGN4Yjc1UHVCdDlNak5WYUpXZ2hUWEJYcWtRR2J0UHF4cDVUQ0s4dDZwX0h2TjRhc2d4dkdEaHdTWmdUS2xPU3Ezb0h1QXI4d2tqejlVX0F0eXhSaUc4S0hUdHllTmFnVWpBcElXX25YZWZnUWhBTmdBcWNTSnoyZXZ5OE5QMGxOaWZ5UUNYQXVJbGlzaVpZMUczbWNzanhONmlzd09YTHRZeHhQV2pnZW9n?oc=5",
-   "source": "SWI swissinfo.ch",
+   "title": "I stopped babysitting Claude Code, and now it gets work done while I'm away - XDA",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcDEyZE5HWGpTUzR2WFpZZnNucDdQajNra2NrWFNYSGdEVUNjdzNQQWJzc1lPUk1udkdnVUlWeTFrVC03d1k0a1d3bzFrcEhINTJQaUtCSTVZcFljRVYtNjhmMTJlN0k3Q05aSldhMncwY1NUTVktY2FaLV9qZVFQSDUtV3BkaWRxWXFUWGhwSkd2OGFKM0FaVWJycUZJZl9EZ0xmZ01B?oc=5",
+   "source": "XDA",
    "score": 8,
    "pref": true
   },
   {
-   "title": "AI Supply Chain Security: What Canary Tokens Found - Hacker News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFczRnMWd2WnpwUVlpVnI1UXllQkdsREgwUW1LUjY1ejJCOG5ja0pRQmI3TkxEYUtSWUNtRHlvbWtXeTJGY3pPZnpnVy1wZENaX3VCQ3V3S0s?oc=5",
-   "source": "Hacker News",
-   "score": 8,
-   "pref": true
-  },
-  {
-   "title": "Quality Isn\u2019t The Main Worry About AI Pentesting \u2014 Data Privacy and Production Safety Are - The Hacker News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kMTJnVFhFRVZZbHdCeFdyUkN2MzRsaHhPTUw0RGctZjNzNmg2Qy04dHFuWlZ3ZEtsSTR0UTdLUjB5UXNpUDhMcmZxT0t3anpkb3dFclZtdlZ5UlFBNjhUTTJnZDFoczlTdl95SDE1SmFKdXRvOUNyaXlTQQ?oc=5",
-   "source": "The Hacker News",
+   "title": "I\u2019m an AI leader at a tech giant. Our industry has stopped taking safety seriously | Anonymous - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlVHTXZiY2xqeHEwTFk1WU1QbFZHamVuZnFSUThEYk9qZmJiNWYybmd6YWs1WElmbWZFbTFkSVVvcl9QUHFrSW5oQ0hMc2ZJOTFieGx4RzdLdUlzM183US1GdnFxS3dCd3AxX1JocUFDM0tKSUZLZlQ3bElPTXFBS1dWTWlzLUc5d2czZER1ZE1mRzBaMVJ4WDRLbDRYY0ZtUzhzZkkzSk9KdnV1?oc=5",
+   "source": "The Guardian",
    "score": 8,
    "pref": false
   },
   {
-   "title": "The FAA Outage Got Blamed on AI. The Real Lesson Is Coming for Every Business That Adopts It - Inc.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmJ1T2V5cUdHdkxGZmppSmVjZWN4YVFxU3E4Z1lQOWs0S0lubDNlSFVfekZiRjU2blRXY0dyeDZpbUVuODAzS2Y3bDljRTZkQnpQV3oyWVZIc1VjMGxGdjRUUHhMdWpuVTdtX1ZlQlpkSWdJbE5CcWVDbDVtTXJKaE8tMEYwa2hMZ2daVGswd0hNdw?oc=5",
-   "source": "Inc.com",
+   "title": "Snowden on steroids: AI agents in phones trigger surveillance fears - POLITICO.eu",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd2hqTlFTQ2tsZEhjNFh6dmVSR1dXVnlwd1JxN1lfM042VWRnZ3h4cEd0SGlrcHZveURLZHllcmpzWUFidnc5Wm1vaTgwd2FTZ3hfV1pzaUZFbElZa3J3Q2xZNlIyYzY1SkFDOElpbWEydDZUVmktUXFsTF9YcXBPbA?oc=5",
+   "source": "POLITICO.eu",
    "score": 8,
    "pref": false
   },
   {
-   "title": "Where AI Software Spending Could Go by 2035: Three Scenarios and the Assumptions Behind Them - AI Insider",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWXlyU0FZUHdsYmUyQll1UXRZVEFsRnBVTVZ5REFQQUtPSmh2RVRmV0ptdktOeEpFRlVpcjRlSjhtNmlramR3VTY4Sk02UFc0LUNUMXJXUVR1bHZlRGlfdE54ZEdFZnJ0YmZTaUhfdE1VWFMxeXRGbDRLeXJwaHhNeXNzY2V1QzMzNWttTy13SXJqamw5WWd4RnFNRDBUTVJlV0NnNHY1cVJ2R3RWY0U2NVJKaEFUOE1NTHJndldCMzVDM2JSa3FmQQ?oc=5",
+   "title": "Who Captures the Money Spent on AI Software? Model Developers Take the Largest Share - AI Insider",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVhheGRvQ2lWVVIwVmlmVmEtZmZ1bjVvM0VtTXpZX3c2OUk5WEhrcURLSVhWR05jOGVCamw0bENVRXdURS13T0I2dTI4b2FfdkxmbXF6N2N3QzNEZmhrU1ZxQ2pNTkdxN3Uwd3Zqc3h0RkRNSFYweGxPZi1VbUN1VmJITlpRbmlza3hma0NSa3VSUGtPNU9rMUxoSE1JbmJscGFHYnZ6X2tDS1RRSkhqbWJoWlBITmh4dEU0YnhB?oc=5",
    "source": "AI Insider",
    "score": 8,
    "pref": false
-  }
- ],
- "Work & Jobs": [
+  },
   {
-   "title": "UBS to offshore hundreds of roles to India - SWI swissinfo.ch",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX0FxakRuNGVhUjU3VGVScjVIcG53ZWJ1YWF4c0JiOVhfVVUtWTdFQ0NzaVFKYkdQWTdGN3lpRTZCZWo4eHdLWWVqcmpFRHQ4cGhoSHp1ZF9ZMUNqLTFldV92N0FvcFFZNXJPaHRzWkRiWk1qUlg5TGJzUEhmMjU0UlRhVTRjcTRONWFtZG1KTFJndG9vX054Z2FDZEk?oc=5",
-   "source": "SWI swissinfo.ch",
+   "title": "What Happens When AI Agents Run an Entire Software Company? - HackerNoon",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWhVWTVyblJVS2tpV0lnbVVPS2JIU3h3bXdDeXQyc1c1TFI1SmdudjlERTlsYUJIc1dUdHEtMDJyWUtMRks0UU9DaVlFaHdzdlAyZURHWlhFZENIbmRGX2FMcEdBZDctaWZNaV9JcmYweEJsUWN3VFdzclFzd21RSXpUb2k0LTFm?oc=5",
+   "source": "HackerNoon",
    "score": 8,
-   "pref": true
-  },
-  {
-   "title": "Immigrants enter labour market quickly in Switzerland - SWI swissinfo.ch",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNS20zVHk2OWZjLVp6T2R4ZElfS0ppajJ4ZkFQVEl5NWg0SlFNSkxiNENJUmZySlhJc2s4TEtfZnhyZXpBd3RkME8wYU8zVTFLeVRKbGhQaVAtc082Q29ZUzBLMjlSdTJkWWZSTUYyc0xvRmJzdkU4MTBpZ292SUY5NUhYVkRHZGRmTXh5Y2ZIMll3N3F4cjVOc1J6UHRUUmNXNXlvN0ZRNW45YWluejN5eHRoT1lDclJVeWgwZHRTb20yMjJRbDRlQnp1bW9GeTFma2hKalBobHgxV3Q0cHRGdnhYcnZzbUdSa0dsbmY4Q1ozaXZDa3R4bGFPemNkVFN5bDYzOU42ZFhRdzJSMVMwaklDSFBiZw?oc=5",
-   "source": "SWI swissinfo.ch",
-   "score": 7,
-   "pref": false
-  },
-  {
-   "title": "Third of Swiss artists doubt future in cultural sector - SWI swissinfo.ch",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSGJhRGdsLWpSallkazJMOGhZRFBBN1ZmVmxhU21xaUV4NEZ4bTdrcEl3aE1BNHhkd2Ztc2Q0ekdVempJb0YzcF9jZlMyeWdoTTAxbnZkeHd4eWFwTF9nTTl5UlNZVUtoUy1XcUtHSE5OWTlsQUV0OWo1YnFidlFqWGVkcjNPcjk4R3JtZzZlXzh6RlljOGE3WDFpdWVKbVlNNThhTFpWT2dvQUhlY1N5VU15eS1OR3BhTVE?oc=5",
-   "source": "SWI swissinfo.ch",
-   "score": 7,
-   "pref": false
-  }
- ],
- "Business & Strategy": [
-  {
-   "title": "Exclusive | Nestle Eyes Autonomous Factory Lines and Looks to Google, Microsoft as Partners - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUFvdy1NOXphTWxlN25CWVV2TlppczdLSERycm44cVJmNmF5Q1g5Y184Tmoyak96ekgyZDd4N1h2d3diVUktU1E5aGNtSm1hV2JyNUltOENIU3NLdW1OcEdKVUk0THhOWF94aVlhMUFrNTBULW5hckZ4eWppTG1uMmU1TW1zdmZzSC14QmZySElQbm53dWE1bnhoMVhYNEtCV3ViMGp1bTl3MzB3QnhnVjdGbVJmUQ?oc=5",
-   "source": "WSJ",
-   "score": 8,
-   "pref": false
-  },
-  {
-   "title": "Nestl\u00e9 plans Swiss Deep Tech Centre for food industry - SWI swissinfo.ch",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVDVxcjh0anNMMTJPUS1sVE1wOTNIbHBzSDFZbjc1Qmp3TkZOaG9IdXp4NG8xZEFZODFTbUNjVDRUMTV3d2dMZFZBcjU3eVVzOG1VY0ZwSWZiYkZPX3lERHpCRXNQQ2ZHYWMxejMyTEVlM0l2amxtSjBWRno4bnl1REFPSVY4OXlEbzV2SXl6VEhNb2RMR0c5T2RzNENkMHJOTXFrV2k4bmpkVmZYOTZCQi04c1E?oc=5",
-   "source": "SWI swissinfo.ch",
-   "score": 8,
-   "pref": false
-  },
-  {
-   "title": "ABB Buys German Data Center Cooling Firm for $2.2 Billion - SWI swissinfo.ch",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGt5VHBxUHhQRUJOTkMzdG9nak5wWGs1R2UzeVdDV0VscU9QWFBzMlJhVXRvaThVOEllaXUzZXdFaGhaWjRNMWd5MFRvanBEbW1maEF3NzhFcHd3cWMxWDZaRGx5aWEzNDVFY1l0TEoyR0lZWG82Nm13NnhkSV9KbmtmaE12UXpSdFBQRWJpWkJCVXp1RGx5NE1SN1BYUQ?oc=5",
-   "source": "SWI swissinfo.ch",
-   "score": 7,
-   "pref": true
-  },
-  {
-   "title": "How Sumitomo Life\u2019s leaders helped teams adopt ChatGPT Enterprise - OpenAI",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpVzU3VTZGTGI0Tk1DamZuOFFOWUxqNm1fZEp0QUVnVUt0dkQ4ZWdleGdvcXVlYVZFMTRLV0otQXdpbGxqNDR1SWZYWFdSeEh5Zld6c0o1RXYyMTR6N3hlRnF6c1dNaDFEbjQw?oc=5",
-   "source": "OpenAI",
-   "score": 7,
-   "pref": false
-  },
-  {
-   "title": "From returns to restaurant bookings: Klarna\u2019s AI assistant finds the best product & price, buys it for you, and you don\u2019t pay until it arrives - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMk41aloyNXRQeW1KZmF4ODdyQjRzN0FDV2NRWEYtYUhYSEYwX0habnpBSEx0ZEE3aFA1TUFtT1UxYkppWlhxT1hpMVh1azZGVm5rVUl0WGI1TXY0eEE5Zi1JV010YkMyOW1GUTdmbnFCN3NvOGM0M05fUkZvdkhjSE5yTUVjdG1CMjQwRE9KVWhUalp3Y2NvcEpPenRVNzMwM0Iw?oc=5",
-   "source": "Yahoo Finance",
-   "score": 7,
-   "pref": false
-  }
- ],
- "Tools & Dev": [
-  {
-   "title": "AI may have solved the most important problem in mathematics - Hacker News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjUUxKbjFZdnNzZ3RkLTJZWWl6RGhiUHhJOEp5djdXWWJBankyTVdYTXBXOU10czN2ODlzZ29RUmMyd0RxYmlYMXlxa00tRGg1TWZ1RXBDaHQ?oc=5",
-   "source": "Hacker News",
-   "score": 8,
-   "also": [
-    "Hacker News"
-   ],
-   "pref": true
-  },
-  {
-   "title": "A.I. Helps Find Major Security Bug in Java, a Software Platform Vital to the Internet - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4YlhWNC1xblo0NzdIaWExSVNOSEl6MkpHMjF3ZDV3OENZUnNzVnEwUTR5U29FWUZiLVRnckE1UTV6c0tURDJSWTlIaXc3N19tcUVILUVlZ2NOaU16ZE5aQkE4SlF6eTFERlJEUVh2WW03WnFZbmNhYlhjNHg?oc=5",
-   "source": "The New York Times",
-   "score": 8,
-   "pref": false
-  },
-  {
-   "title": "Agent swarm trying to solve P vs. NP - Hacker News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NN21aRVJPX0xaV0FLRmJqakEwaWdZRnhLeTAxV3A0b2tVTmVRVVZaUDRTbWZkY09yLXpyR3gtbHB3OXVGOVFuemVmblpvRWljQVMxNUxXNnY?oc=5",
-   "source": "Hacker News",
-   "score": 7,
-   "also": [
-    "Hacker News"
-   ],
-   "pref": true
-  },
-  {
-   "title": "OpenAI upgrades ChatGPT and Codex with new GPT-6.2 Astra and Sol models - 9to5Mac",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmtXTWpWb3ZFOENEcGNqb3BrWHI3alUyNFJCS0FrNE16cEVLSl9oQmVWTVJLdXJKLTc3RlUyUnJFSmpDcjJjTmdsZ19sUDYxSU1LSnluNGM1NUVZY3dvSF90ZU5QRDQxWWd5THp4ajQ5OGdhVjljSFZnOXd5a0h1R09XdThlS2NlTkM2T2EtYmQ3aXhNWW9pMVhxZnVxLU80SlppcnB3?oc=5",
-   "source": "9to5Mac",
-   "score": 7,
-   "pref": false
-  },
-  {
-   "title": "\u2018Absurd ambition\u2019: Pulumi expands into software delivery with AI agents that ship and fix code - GeekWire",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa09lUG9wZ1NOWTZWSzVEMV9lSEMwa0JEaGNhUmxLclpLRC1vT3FXRk0tWHBWMG1SU3V4TzhVUHVOX1A3UTUxdUI2eTlpX2RVamVvWkFERkxDRUY5UXNaRVdBQXpiMEgyUlZyU2JoMGVZM1FMdW10bE9WSmF6WVlYbU56ZmkxNTZheTA4VEllaWYyMzdLSmEzcG1xSG5FTjc1SUhZQS0zWWNFbkJKR1hCcDZmZENBTUtDUWJ6ajZ2OA?oc=5",
-   "source": "GeekWire",
-   "score": 7,
    "pref": false
   }
  ],
  "Privacy & Safety": [
   {
-   "title": "Muse privacy invasions are freaking out Meta staffers, internal chats show - Ars Technica",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGJmU050WEQzdDljRHE3Tk5EZjNjbklHRzF0bHRjcHJLWVpKYmFUNTcxUW5OWFVwSDJKZ194cE5zRk40Z19LczRRYWZKWnNhLU1oQ1F3blFtNzlSdmJPOVNPYnp5STlHdFBvYXFjWmstbXl0ZFpRd08xbkFtRjRMVUE3czFQZHRYRXJZUlhzYW5TUndlb2NqLUdCek54OHhGY1FXVlRZeGNBQl91bngtY3E1VzFNeHlIZVE?oc=5",
-   "source": "Ars Technica",
-   "score": 8,
-   "also": [
-    "Fortune",
-    "Reuters",
-    "Tech Times"
-   ],
-   "pref": false
-  },
-  {
-   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. - Ars Technica",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdm5KMUVaRHFqd1FEUEdvQmZrUlhLTkJEaFNETS1pR1hUX1J3MkJIeG5yb0M3VnZieC1TRFpybW5MVm95OTJ0SVVGR1FEbVA5WDlsV2dWMHJXb21LQ1RQaGZ1eTl5QVo5VmI3WTBUa1owU0lfS3REaWNZb1FaS28xSVYwMF9odDJBUXZMZXNXT1pyRnkzRmxJSmJxUWJ2bGZpMkRqSWdIYXdMSDRFXzZDNzNFSWg?oc=5",
-   "source": "Ars Technica",
+   "title": "Signal Moves to Block AI Agents - Electronic Frontier Foundation",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00cE8ydHcyVlZmaS1vbnR1bnl5U1MycnhQb0dfUWgzNHEzNnZqWWFKcUVXOEg5N1VVaF9vckN2aHI3VHAxNHhDWUVxcUltWDNrb3lLRlpxVG9jRUhHRS1tNHZfZEVrQ0o0Rmp4M1A1LVduTmM?oc=5",
+   "source": "Electronic Frontier Foundation",
    "score": 8,
    "pref": false
   },
   {
-   "title": "Healthcare firms fail to monitor AI tools as shadow AI leads to breaches - Cybersecurity Dive",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMlQxT3EtM3ZZc3R5M2xtcWJRZG5QYnlZVlBqX0l2czJqQi1jSTFSUTlTVkkzSXRxS0xoQTVLd1JCVDNEbEtOTVFVRlB0VTlQRUI5QjBudnZVdkxFY1ZTNWxBaXlLWnpXQ2I2LXRXR043Zlh4T18yM0JpM21tWjVlV0hiQTc2NUxELTRXNTZB?oc=5",
-   "source": "Cybersecurity Dive",
+   "title": "AI teams need to prove their privacy protections still work as models and permissions change - VentureBeat",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZlZyOUk0T0xGNEc0Y01HLXV1anM5UXRKdjRfT3hiYkpGRjBVa0drc2VDNFhmYXJLaE1QVFVTREF2dVNhN0tRbDNxNHdESm1ETHhSeHlNUG5RS1lna21iMVNkVjhINWtCajdjRVZpanNCakdka2hxdlRkMlZ4c2liclR5b1NCZXJvZGl6SmxrRk1PZVU4MTEwYXd1ZHlSaG80UTBZY2FMYlVFdDhGcjBrVExWakxEaXNKdjdodTZUMU56RzlQTEpYQjNn?oc=5",
+   "source": "VentureBeat",
    "score": 8,
    "pref": false
   },
   {
-   "title": "Together.ai: Prompt Leakage for Requests - Hacker News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84RE0xVUtnOHJ0dUlJdEFSNTl2VjdUZ1p1U1lhVFptYjB4cVVMU2dINGNxcXk5eUwtc05CYXJ5eFlpTU5iRFhUSUcyd2hINC1uaHBYWGltQUE?oc=5",
-   "source": "Hacker News",
+   "title": "AI Privacy Compliance Switzerland: Owner's Guide - Global Advisory Experts",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjNWWHVEVzNzak82QjJtVmdHN2x4RUc1eTE0V05TRXJFY3diTG9tQVdmRVVQQUJYM2tvNmF1VXFyYktYY2taYmVpX2VPR3B5S0FMZGRPNTJ2MHIxZ1VRX0dxeGdVNjM4V3F4ZVRWdUM0S0VMWnpmaFMxbEZ5SU92SVFlX3dGemFMR0VRWGlVTlA1dw?oc=5",
+   "source": "Global Advisory Experts",
+   "score": 8,
+   "pref": false
+  },
+  {
+   "title": "\u2018Privacy must be built into consumer-facing agentic products\u2019: Meta Muse AI has officially launched in the UK \u2014 but British data watchdogs are keeping a close eye on where your data goes - TechRadar",
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPdzZUQXJPVkI2SlRLZmJ4VkRUX2JOcm4xNEQ0NTIwclJydTVCWEJqR1pZMTVQTVVUeEZsM2hmek1zcGFwZVJZMHdfQTFNNUxqLTRvbWZJVnFZajQ5SFpVck1sek9MVE5vQjFPekl3RXRqaFBHMEZtcFpqaTZSUE9ZdGdvaGV4R2lacHZSNmJqS1FNVy1UeHpQMEZLQ1paVG15N05QY1haVUEtUHlLMzYwOERDVTJwbGoxVkhlT2l4SXVydHRqdVNYZTY5UTJYZ0lJZU02eVFqYURDeEVDY3ZSWGQ2d2pWZ1dwOTdxSmF6eWRucE5VY1EzTksxOE1pUENHNmtfYlpWbm8xLUJ1dU9fT1BObklvYTFhLXNOZGpuemswekJ5UkhiLUtZMG9UX2JLRWFsU3N4UWE3Z09Dd1NWOTY3d01sZ296MW5IdHBsNXE?oc=5",
+   "source": "TechRadar",
+   "score": 8,
+   "pref": false
+  },
+  {
+   "title": "Check your ISP router now: UPnP may be opening ports for devices you never approved - XDA",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xY0s1ZkFVRm9kOHFRX2lGSmphbXludFBScDBZZ05CN0VweUR5VjZnczJ5cVpFLWdMV2lncTkyY1JiVTQ5a2g5ZnBESFNrMlQ5ZVdZQ1Y2azlMME9rdXlIQjk5TlhYUF9STDZVaklCdlpRejJEc25NQw?oc=5",
+   "source": "XDA",
    "score": 7,
    "pref": true
-  },
-  {
-   "title": "Investigators Tricked Top AI Models\u2014Including ChatGPT And Claude\u2014Into Planning Terrorist Attacks - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTm43Q3dKRmotUXZfV3ZYLUJ3dVNRN2VreWp0SjA1OHkxYXBMb05tN042Qk1rd0hDTVh2ZGo2clZBN0VrUzdTb0pFZVZhOVlPR0J1X3VfXzZrTm8wamFNMFp0YkVPUUJ4bTQwTVRfZGprQmdXTkdaazFTUFhiR2dsbndrdXBPbmZkQWdidFgxZWpnc3hYWmpSRkRYbGFoX0tUZHhfNUoyU3I4dzZpS1RiNnZIbUxkRk5vNEZZMHZXWXJ5VkpqRW9wZWozak1oeWx3TmhJ?oc=5",
-   "source": "Forbes",
-   "score": 7,
-   "pref": false
   }
  ],
  "Rules & Society": [
   {
-   "title": "Court: 4th Amendment Disallows Use Of AI-Generated 'Probable Cause' - Hacker News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQeXJhakk5U3F3NldtV0t0amdaWTJqWTFMcjZGX3Uzd0paZW9KMWNVaU1QeHByNDA3R1RfRW4xSWNXNVM3SFFGQXlPSld0MV9lTGNwUE9QSmQ?oc=5",
-   "source": "Hacker News",
+   "title": "Switzerland reports first AI-enabled cyberattacks on critical infrastructure - SWI swissinfo.ch",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNDUweGQtUXJxZXZiSzlEUHNIQ1R0NzFneElyeTBMLWRTZ25qM3czUDFUUXVXdEVlS0NWckUzQTVMVS1rZWlYak1mNUVwUGFKcWtpSGJFcUQ1SXJuTjk3bEM2RjVTa0E4RTJkTzlBa0w0bWkxMmZJdnZLMXJXaWxhV0Y3QXdrRjJ2WWIwZXUzRi1GY0x4czRHLVhCM2syeHBubExPZllObzJpWjA1OUJ6Q21UbEw0X29LSmJqMHZB?oc=5",
+   "source": "SWI swissinfo.ch",
    "score": 8,
    "pref": true
   },
   {
-   "title": "California sues ChatGPT maker OpenAI over rogue hacking incidents - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUm9lT3diMkJDOXJsTUJ3T0ZXQ3NqcFgxd2RHZDROdWJVaUtHWTNZT24zS3hMN0tRTkJuMFpOOVgwV3E2bDBDdFljYldPQjlHSlpOQmFGTF9tR0ltVkxubDVhaUN3TS16eHlsUXQtNERMeFF5N1lVRVV0N1pUME5sXzVUdWxBQmhFWHJhbXhBZHVuM3h4Ri1JOGNSYzZ4MDRpalpaNjM4c1pveGVFcUtv?oc=5",
-   "source": "NBC News",
-   "score": 8,
-   "pref": false
-  },
-  {
-   "title": "Oregon sues OpenAI for $2 billion, says ChatGPT puts kids in harm\u2019s way - OregonLive.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzkwN0NGMlhFdDV4U01lTkFPdklkWkY3QkdHMnRCVVF5MElRU3ktd3prZENEem9LeVVEMGEzX1FfRGQ0VnItRjI0ZExVWlhIQnQwMTNjRXljbTdCV0ZRNy1sY3RKQ2tETmJHWC0zY2ZkNzZTVWg2dDUtUjBTN3htbDZfSVk4blJrZXBnY1pCTGxVcmkxMmtuQnpFVkRLTnI1a2NWV0RjbzJEVXN2cEx5TXpLYl9UOWdk0gHMAUFVX3lxTE5HdHJ3OFFXcEpIVHZLSm9YdGVNYVFheUgxNUxDd0lIZnlzTHd5a1A0S0N3RWN4N3NiZ3plY05NTTQzVk9XUnB6ejA0T1k1WWtad0Y2dndUdjFTenR6YUN0eXBtTFR5MklMNWdCOVVGdW1uU0Jqd0dPOEhHazdkLW9CTUZPem53VWNnX3FIejNla09TZnFSMGZHZEk0LXlwTUVKX1k3OXZVeVgwYVRrdm1Ud3U5U3QzeHNNemIyY1NhaGxoVW5IbkZjYjRhQw?oc=5",
-   "source": "OregonLive.com",
-   "score": 8,
-   "pref": false
-  },
-  {
-   "title": "Workplace AI Tools May Expose California Employers to Wage-and-Hour Liability - JD Supra",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vTnpIYU1maEpaSndFZ3lPM01KeWVadUhiYURKV01IcW5kMXBYT1lqc1JMRVFTSWFzOWxkbEJJN00xUTI4VzZJLUxtNDNoUGVOX3dKQTJJNVd4aVB6SFZKOXB4X1hIdHJxM1pCSnYwQ0lmVHdpdXg4X3Vlc3Q?oc=5",
-   "source": "JD Supra",
-   "score": 8,
-   "pref": false
-  },
-  {
-   "title": "Google workers tell their employer not to punish schools that don't want AI - Hacker News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93T1hfV2cyTkZmb3Jzci1NOG45c3YxcjJ0NVZiWlU0M3UteEhzWmtjOVVSNkR4RFJtbHhYQUFzdElRNDhhOThTT2E4RUNZTmdTRjAwdmJPTGI?oc=5",
+   "title": "Woman evicted after landlord's AI assistant told her she could delay rent - Hacker News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EaEl1ZlpTaWRwWGlyZTRkMjVMc3JLdHZRMG1RMmtrT0ZKTG53N0ZsZ0xTN2xmcVBWM0I1THA3Z210Z2tRQ2RhLXlzX1hMVXRPbDVpYlpCdEI?oc=5",
    "source": "Hacker News",
+   "score": 8,
+   "also": [
+    "WEAU"
+   ],
+   "pref": true
+  },
+  {
+   "title": "41 states oppose Character.AI\u2019s proposed sale of children\u2019s data - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWVI0MU01ZEdHMFJsMGNHTlVILWphZGEwTDJPRGhGV21nc08wU1o4ckpqeGdjNlpGdlhzZWVDVDFLbTkyMUNGQzNSeUdDTlZHVHo0R3MydWZsVFdHTDVIYVc4Z3hBVDY2ek1xY0VBdy1lYUxWRU80bEpMdERfYTRFMUNNSm5haVhFci1zYQ?oc=5",
+   "source": "Newsweek",
+   "score": 8,
+   "pref": false
+  },
+  {
+   "title": "Los Angeles schools block Google's AI features, consider dropping tech giant's products - PBS",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaDdJRHZ6bGRaMVI0V1Q2bkpfMzlPaG9hZHFZVzRsUWdrc1VyVHZ1VGJySk10R2VFeVVUVzh5LU9pbGpFMDczd2lVQU9MM0ZMeEFlMTV4X2NDR2I3Y2stSlZRX3JEUWRWeHBrYWkwNUhCX0tra1dMaUZMZTdRWmlDTFhJb3c1dTdyS1JDRkZ5eUlPUzRGd1htcGNuU0dDd2JlTV9GMy1FaHlXNzR3NV9fbkpCVjlVNEJGdVHSAb8BQVVfeXFMTzRheldmSHRmdlp3YXNQR2NfdW9adUxYYVdtZ3FwSWFra3VGcm90cVhTSzUzNmk1WVY2b3I2Z0xrLTJHRUNOa29icEQ0b2JiYlpPZWh1TFZlLTBKalFrWmhRYW5uTDBLZ0dRMDZDTlctNmZxVFYzT2E3blQ5RzE2WEZHMzU1SWFXMGhUaTU2cHd5VUN3MUl5aDdKSy1OWTROSXdYM2ptUEh5dmxscHNXM2VJRjBScHZ2R1F3enNVQmc?oc=5",
+   "source": "PBS",
+   "score": 8,
+   "pref": false
+  },
+  {
+   "title": "\"The temptation is very strong\": social scoring systems are beginning to emerge in Switzerland - Le Temps",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV1Z4eFdueGI1SE5rTWhyT2VJV1UxenFuYjNQYWhITy1za29NY21pZDFUWU16R0k2M2FQYVQ3RlRXQm1OZ1ZCdjNUS2RTMzd2OTFmSzNlTndxM3BMSXNMVHpGQWRkcWhYYUhTX0dFbXNXdjd3TF94YnR1cHR2aGhleEtxcEJUYWpWWlJUblpNVElvbUdENkdVaUxFck9CaHNrOFdUX2IwRTJoSGhSamZDTTJuRDlzRk5hUXh5T2kwZHZ1TDE4NHBwbE9XWUVJV3VkVWM4?oc=5",
+   "source": "Le Temps",
+   "score": 8,
+   "pref": false
+  }
+ ],
+ "Business & Strategy": [
+  {
+   "title": "AI investment boom raises risks for insurers: Swiss Re - Business Insurance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1NuOXB3UkI0eHdMcDFUb3hydF8tN1BQYURHZ3FFZ1JqTldwa28tSllicElBOGo5ZjhnMGE2S3RvMm9zdkphZnE1SFFhekZrcVM5Vk1zY3RIRXhDT0l3NFlyMHZwNmtKcF90cUlURmZXMGl0dkpORXZBLXBxUnV0cGxRQkZHTmZ0NXp3VHYxSnVoUQ?oc=5",
+   "source": "Business Insurance",
+   "score": 8,
+   "pref": false
+  },
+  {
+   "title": "Washington announces fresh Swiss tariffs of up to 15% - SWI swissinfo.ch",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM0VJUUpPN1FZLVEwYXhtelhGY0xFWTBKNl9SQUV3VENPNG1xbDN1ZjhJUkNtUzZBM25wWjlOanczSTM1S2lsREdzN3ViUkM3Mm4xVmh5RWpBLVlyZXJ4OXUyUEV6V0Y5VXhvaW5nYk5tV2t2ZXVJWm1EZjFkZGRsSEx4OHhhWE9DazIxR0dmQ25UR0dKS0RVVmdGdDdhLXloTGh4M3VVWUdfcjF3c1BpbW0wbEV1UnFzOHRDeGthdFg?oc=5",
+   "source": "SWI swissinfo.ch",
    "score": 7,
    "pref": true
+  },
+  {
+   "title": "Sam Altman needs a physical AI device because Apple won't give OpenAI data for ChatGPT\u2014Tony Fadell - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNOC1ablRUWlFkY1k3MWlpZ0RZYzh2LTVfb01ZRUFTeFMxWXBzWElBVmhpMEVwd3JRbXBXR0ZGdTRRc19BMFdtQlBqODZZZ09OeXhfRlU2Nzk3d1pCVTVHdlpld1VYOUVNWjZMckluZTg4dnJWaEpOdUYtMVRHLXhyRHBiSDk5QnUtRTBKM2ZRRU5JMDlDZmFCYTdabGFEUUdQMHlDWWR4cVJGeFNSVUxrUkthd0VVTWZkVTZTWTY5b3UwQ3I4LVljODZrbmlFYXNqQUMxeGR6YklKOEw5ZF9YQ0NxX1pDMlNsUWpVblJTamp0b3lZOFlrMmpORkZ6ejZUUnJ6RGM5OA?oc=5",
+   "source": "Fortune",
+   "score": 7,
+   "pref": false
+  },
+  {
+   "title": "Amazon Acquires Chip Software Business from AI Startup Decart - The Information",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGxwb0piQjRYaXFvbEpVRE1CaDFMZWE0SVBGS1FLcXZJMlEtMnEwQnZoV0l1VGdEbS1NdXlUeW14VHlIT1JTc192czlZMTdXclhLOG11X3dKbzhKbEU2S1lURzd5b2lpblJuSUZvaTFveTVOQmFxYkNCV3Y0Zk9vd1I1b3drU0JCX3Rqb004SkRSVDVRVTRCczB6ZkU5UQ?oc=5",
+   "source": "The Information",
+   "score": 7,
+   "also": [
+    "CNBC"
+   ],
+   "pref": false
+  },
+  {
+   "title": "Three in four firms open to building software with AI agents - mspbusiness.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVEppMWI2NGVLWGVxaGd1bGpsVVp4ZVNXNFVwcjR0WU01RXZUMHN1aFFhWEJCdkNSRk5vZjU0aWdzZHRfMmw2VXZvM1VvLUVQbldQOGwzWHB0VUhyZndGRzdUVFNPQVhGdm5QM0ZMUzB4UEs1by1UUzdfek9zS1FFT0JhalFfYnV6T1FuREJTN19maE9vWWJnNW9PQUFIbUlPd05UcjBBMjdORG9i?oc=5",
+   "source": "mspbusiness.com",
+   "score": 7,
+   "pref": false
+  }
+ ],
+ "Work & Jobs": [
+  {
+   "title": "Swiss increasingly worried about job security - SWI swissinfo.ch",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSC1xd0ZNNHRhR2czSEZkTTIwT1FvdTVqSnIxT0lGNDZlT3FjSFV5S3ZhbW96UG1Wc0FQZkFVZkgwc2o5Q1ZSRmFTd3UxN21uOTNyNHRiSnUweFBDRkJWX2JzWVhiSDBMUXJBT3h0ZWxJcDZvcGg1NmRGbDQ4dVNFUnZSNWVpZXBjUVg3MkZ3bTdGczMwMnlOcnVzSGZrX0lKbFlKSTBR?oc=5",
+   "source": "SWI swissinfo.ch",
+   "score": 9,
+   "pref": false
+  },
+  {
+   "title": "An AI apprenticeship programme seeks to empower international agency staff amid job cuts - Geneva Solutions",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS0pRdzRXczExWkM1QXFFZ1hScUtFSEdpNURvMlIyRm5qaHpRX0tQcG9fRlc0RWVNeEs1SFJWQzgxZVZjT1RWSURUTy0tMlZpbjQ2bXpBR2R6SzhOSUFMNWRCaW15RDdvd0NUTmdzRlh3S1NoWTc1N0MzclprN3JqSHBiYTlrcnFNb3plVzVicEFycUVJT3Z4ekViVVBWSllJcjVvWGdWLXVDSmlqUjdGYkYxOEg2RmR3dndzZUR6bUpxUXQ1T3NGdmV3?oc=5",
+   "source": "Geneva Solutions",
+   "score": 8,
+   "pref": false
+  },
+  {
+   "title": "Swiss skilled-labour shortage continued to ease in 2026 - SWI swissinfo.ch",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEJYQk1xd2tLcTYtdWNjSmludWJjWHkzS2xlOW84a1AtSk1rejExRlA5VkpFZGF3bUZDelpYSjh6NzU5U3IyanZpRnJZMS1kRnhsX3QzNkF1eWhYbXBOQXFwSXpjcmJURUhxSXZGcDMwVk1HR3ZESGRUR1dNODR4RFJkcmRmbTJDcGJNYWw5a2hZbUxsa0RhU3VHYjdtN1c0RmpwTlNSbGVvQk0?oc=5",
+   "source": "SWI swissinfo.ch",
+   "score": 8,
+   "pref": false
+  },
+  {
+   "title": "Employment in Switzerland rises in third quarter - SWI swissinfo.ch",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVF9ua21zcHBwUnA4a1FqbXNKX0hSeDRyUGlUTzNfZjE1dTAzVVVMVU5VS0FRN2ktSDhtRlRWQUFXSHNpNmNld3l2cFhZZUd6U1hCUnVQTnJ5V0pDYXJscUxhcXlmY2xQQnFzNFBLek5Hazd5T05Hemo5dnlsQXFwMjNsdVM2aW0wVXZCTTNCQUVTNDNCNkZmbEFkWXdSU2pHMUE?oc=5",
+   "source": "SWI swissinfo.ch",
+   "score": 8,
+   "pref": false
+  },
+  {
+   "title": "False Confidence Report: AI Boosts Self-Confidence, but Control Declines - www.organisator.ch",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS2tkS1BjMFZ0dDVfZ3lsS2lzSnEtOFU3ajNWWVNjZS1FU3F5OGRSNnFfMHB5ZUU2aEo5NnVDVW5md1FPNklEWnFxRlRqWnRaQVlQTGljY2FrRzdIb3U3X2hDY2NCN3J6N0I2bUYwMkllcDBBMVd5c2JpQVZ0anZpbEU0b1ZfTFAwaTd1QUE2cnBQbFkzdkFXLTZxUHhzRVlKQXRqQS1HRXhFRXJuR2ZTbTBDRjdIc2R1TlU5c05wcEdMVVkxZGc?oc=5",
+   "source": "www.organisator.ch",
+   "score": 8,
+   "pref": false
   }
  ],
  "Frontier labs": [
   {
-   "title": "How OpenAI\u2019s Performance Factory keeps ChatGPT fast",
-   "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+   "title": "OpenAI and Cisco introduce Shirudo",
+   "link": "https://openai.com/index/introducing-shirudo",
    "source": "OpenAI"
   },
   {
@@ -230,29 +239,9 @@
    "source": "OpenAI"
   },
   {
-   "title": "See PR scans in action",
-   "link": "https://openai.com/business/learn/pr-scans-demo",
-   "source": "OpenAI"
-  },
-  {
-   "title": "Get started with Daybreak Blue",
-   "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-   "source": "OpenAI"
-  },
-  {
-   "title": "Explore the Codex Security Plugin",
-   "link": "https://openai.com/business/learn/codex-security-plugin-demo",
-   "source": "OpenAI"
-  },
-  {
-   "title": "Inside the Codex sandbox",
-   "link": "https://openai.com/index/inside-the-codex-sandbox",
-   "source": "OpenAI"
-  },
-  {
-   "title": "Advancing chip design with OpenAI models",
-   "link": "https://openai.com/index/advancing-chip-design-with-our-models",
-   "source": "OpenAI"
+   "title": "A more tailored Google Search that\u2019s uniquely yours",
+   "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+   "source": "Google"
   },
   {
    "title": "Introducing Tool Retrieval in the Gemini API",
@@ -275,9 +264,9 @@
    "source": "Google"
   },
   {
-   "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-   "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-   "source": "Google"
+   "title": "XLS-R: Self-supervised speech processing for 128 languages - AI at Meta",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOS0xRXVEVzhkajJHM0lnd3V2U05NbUdMNjM3eTFyV3kxZ1R3YlNocm9faFZuT1R1akUzeWpXQURJUENqNUxWZ09xcm96QTJhVW9tcjI4Zk1ra2l4bXBucEs5eVBieWJ4RUNOMXpZd0U2Mlk0ZnFKWjVfbTVXQmZscF80a01VdFJvRWU4?oc=5",
+   "source": "Meta"
   }
  ]
 }
