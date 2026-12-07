@@ -1,0 +1,72 @@
+{
+ "Privacy & Safety": [
+  {
+   "title": "Ten reported cases of AI cyberattacks on Swiss systems - SWI swissinfo.ch",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZUNxX2JqaWZaNXRiT3lqd3VCNi1jTXJRSEpUd0FqQUVIeFZITEI1eFU5U0lQS1lQTnNTaTVhM0I2ejRXZmZIeTkxWTFLbEh2LUUwTXg3U2EtY1dibDVFT050dFRSd25jRlNHQkMtMkU3SFJNS1dmREVxVlJ3RGNLNjFiY1lTZHllNEhrall5WU1tR2dlY0NyWTktc1FJTUtraTFJZ0gycw?oc=5",
+   "source": "SWI swissinfo.ch",
+   "score": 8,
+   "pref": true
+  },
+  {
+   "title": "Swiss pharma giant Roche Group hit by cyberattack - SWI swissinfo.ch",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkdzUTNHVXh2R1VvQTJMT0k3TmpwRGc3UjhrNnVuUTgydndCMnF6RnRCUFV0Z1BHa3NNQmI1bnJOMG5TOEdqbHRnakV5ckh1LTFidnp0Yjdva3Q0cGdMSlVBS1BZYmc1WkdKOERIdlRlTk9iVGdzSEw4LTlXNFQ3d3Z6aFdkTVE5SmtKTlRVd25UQQ?oc=5",
+   "source": "SWI swissinfo.ch",
+   "score": 7,
+   "pref": true
+  }
+ ],
+ "Rules & Society": [
+  {
+   "title": "Swiss financial watchdog warns of growing cyber and AI threats - SWI swissinfo.ch",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3FmM3NfM05kTkpwWHhWMzYzckVBVzdYMnVHY281QUZmQWQ2MlBsXzN1Z1NydGlMWFhpSGQzb3ZXWW5NMW1hVHNmZXh3aXhMQ0MwRGdrdFVyanRPcENFNTExb1VpcXBJVjJsS0JFbEtmNjFMR1ljVzhheTJPWmZUelZlR0FQa2l0Y1l6NTA0NDJiQkZ6S3hJSG1JakVBTHFu?oc=5",
+   "source": "SWI swissinfo.ch",
+   "score": 8,
+   "pref": true
+  }
+ ],
+ "Work & Jobs": [
+  {
+   "title": "AI Is Changing the Swiss Job Market: With These Skills, You'll Be Prepared - blue News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY05RRE1BY0p4LWRPTy1pY2VLUzlTNFVuQTVpXzk1emo2dkZpZWxZM2dqYWhRM2ZLeUNadHFwR0ZRTVF5enluTnc2Q2RnLWNISFZqbWcxYXFlbmFBVFRCTWc0MTI1cDVKc1djbE8zY0N3S2M5c3M4NEY5aUxTQm5YdkN5WHpOWks4dm56THlFTGZKTXNoU243blV0RUs0MHdRNHo5dnIwRHNSanVYRVRtcU13U0ZjMDJu?oc=5",
+   "source": "blue News",
+   "score": 8,
+   "pref": false
+  }
+ ],
+ "Business & Strategy": [
+  {
+   "title": "Many Swiss firms report investing \u2018too much\u2019 in AI - SWI swissinfo.ch",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVgzNkJCMzZNU3p6UkhYeUxOejJHMWF5SVpfalRRaXZRS3hvdE1CcU9NTVIxWnRzODlVZ2ZIN1B4bEx5WFowaFVyemJYYk9id2FtNEJ4VFRrdDltRS16RTROVDZoamZVUFdjODlXZlZ6MFAzWkpaWkNkTGhPTVRzUGlURHJydGdjSnBjWFlNbEVJbEhVY296RVNTMkNURmliaVAteFV3Z2tibDNiZUY2V3Y4bGY?oc=5",
+   "source": "SWI swissinfo.ch",
+   "score": 7,
+   "pref": false
+  }
+ ],
+ "Frontier labs": [
+  {
+   "title": "Expanding AI access for California\u2019s public servants",
+   "link": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI"
+  },
+  {
+   "title": "Bringing dots to more people in ChatGPT",
+   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "source": "OpenAI"
+  },
+  {
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Google"
+  },
+  {
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google"
+  },
+  {
+   "title": "A more tailored Google Search that\u2019s uniquely yours",
+   "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+   "source": "Google"
+  }
+ ]
+}
